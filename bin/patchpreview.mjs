@@ -9,7 +9,7 @@ const projectDirectory = resolve(import.meta.dir, "..");
 const viteEntrypoint = resolve(projectDirectory, "node_modules/vite/bin/vite.js");
 const args = process.argv.slice(2);
 let host = "127.0.0.1";
-let port = "5173";
+let port = "4512";
 let shouldOpen = true;
 let patchPath = "";
 
@@ -18,7 +18,7 @@ function usage() {
 
 Options:
   --host <host>  Dev server host (default: 127.0.0.1)
-  --port <port>  Dev server port (default: 5173)
+  --port <port>  Dev server port (default: 4512)
   --no-open      Update/start the viewer without opening the browser
   -h, --help     Show this help`);
 }

@@ -57,3 +57,11 @@ bun run preview
 ```
 
 Set `PATCHPREVIEW_FILE` during the build to include that patch as the initial document.
+
+## Named localhost
+
+Start the local Portless proxy with `portless proxy start --unprivileged`. Register each alias once.
+
+Run `portless alias preview.patchpreview 4612`, then `bun run build && bun run preview`. Open [http://preview.patchpreview.localhost](http://preview.patchpreview.localhost).
+
+Run `portless alias patchpreview 4512`, then `bun run dev`. Open [http://patchpreview.localhost](http://patchpreview.localhost).
